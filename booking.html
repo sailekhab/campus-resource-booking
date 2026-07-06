@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Resource</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            Campus Resource Booking
+        </div>
+
+        <ul class="navlinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="mybookings.html">My Bookings</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+      
+    </nav>
+
+    <h2 id="resourceName"></h2>
+
+    <div class="card">
+
+        <!-- Guest House Form -->
+        <div id="guestHouseForm" style="display:none;">
+
+            <label for="checkIn">Check-in Date</label>
+            <input type="date" id="checkIn" min="">
+
+            <label for="checkOut">Check-out Date</label>
+            <input type="date" id="checkOut" min="">
+
+            <label for="guests">Number of Guests</label>
+            <input
+                type="number"
+                id="guests"
+                min="1"
+                placeholder="Enter number of guests">
+
+        </div>
+
+        <!-- Library & SAC Form -->
+        <div id="roomForm" style="display:none;">
+
+            <label for="date">Select Date</label>
+            <input type="date" id="date" min="">
+
+            <label for="startTime">Start Time</label>
+            <select id="startTime">
+                <option value="">Select Start Time</option>
+                <option>9:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+            </select>
+
+            <label for="endTime">End Time</label>
+            <select id="endTime">
+                <option value="">Select End Time</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+            </select>
+
+        </div>
+
+        <label for="purpose">Purpose of Booking</label>
+        <textarea
+            id="purpose"
+            rows="4"
+            placeholder="Enter purpose of booking">
+        </textarea>
+
+        <button id="bookBtn" type="button">Confirm Booking</button>
+
+    </div>
+
+    <script src="script.js"></script>
+<script src="navbar.js"></script>
+</body>
+</html>

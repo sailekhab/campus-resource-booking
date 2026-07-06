@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            Campus Resource Booking
+        </div>
+        <ul class="navlinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="mybookings.html">My Bookings</a></li>
+             <li><a href="contact.html">Contact</a></li>
+        </ul>
+       
+
+    </nav>
+   <h2 class="title">Available Resources</h2>
+
+<div class="resources-container">
+
+    <div class="resource-card">
+        <img src="image/guesthouse.jpg" alt="Guest House">
+        <h3>Guest House</h3>
+        <button onclick="window.location.href='booking.html?resource=Guest%20House'">
+            Book Here
+        </button>
+    </div>
+
+    <div class="resource-card">
+        <img src="image/library.jpg" alt="Library Study Room">
+        <h3>Library Study Room</h3>
+        <button onclick="window.location.href='booking.html?resource=Library%20Study%20Room'">
+            Book Here
+        </button>
+    </div>
+
+    <div class="resource-card">
+        <img src="image/sac.jpg" alt="SAC Room">
+        <h3>SAC Room</h3>
+        <button onclick="window.location.href='booking.html?resource=SAC%20Room'">
+            Book Here
+        </button>
+    </div>
+
+</div>
+    <script src="navbar.js"></script>
+</body>
+</html>
